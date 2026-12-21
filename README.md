@@ -31,7 +31,7 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
-
+```
 <html>
 <head>
     <title>SLOT TIME TABLE</title>
@@ -95,6 +95,6 @@ Publish the website in the LocalHost.
 
 </body>
 </html>
-
+```
 ## OUTPUT:
 <img width="1917" height="976" alt="スクリーンショット 2026-12-19 210457" src="https://github.com/user-attachments/assets/bfe2ff03-b626-448c-aa37-bd9ed163c71a" />
